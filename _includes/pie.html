@@ -1,13 +1,16 @@
 <section class="franja">
   <div class="contenedor franja__fila">
     <p class="franja__lema">{{ site.lema }}</p>
-    <a class="boton" href="https://www.instagram.com/{{ site.instagram }}/">Síguenos en Instagram</a>
+    <div class="franja__botones">
+      <a class="boton" href="https://www.instagram.com/{{ site.instagram }}/">Síguenos en Instagram</a>
+      <a class="boton" href="https://www.youtube.com/@{{ site.youtube }}">Suscríbete en YouTube</a>
+    </div>
   </div>
 </section>
 <footer class="pie">
   <div class="contenedor pie__fila">
     <div class="pie__marca">
-      <img src="{{ '/imagenes/logotipo-blanco.png' | relative_url }}" alt="Candelillaz" class="pie__logotipo">
+      <img src="{{ '/imagenes/isotipo-blanco.png' | relative_url }}" alt="Candelillaz" class="pie__isotipo">
       <p>{{ site.description }}</p>
     </div>
     <nav class="pie__enlaces" aria-label="Enlaces del pie">
@@ -16,6 +19,7 @@
     </nav>
     <nav class="pie__enlaces" aria-label="Redes">
       <a href="https://www.instagram.com/{{ site.instagram }}/">Instagram @{{ site.instagram }}</a>
+      <a href="https://www.youtube.com/@{{ site.youtube }}">YouTube @{{ site.youtube }}</a>
       <a href="mailto:{{ site.correo }}">{{ site.correo }}</a>
     </nav>
   </div>

@@ -8,8 +8,8 @@
       </picture>
     </a>
     <nav class="menu" aria-label="Secciones">
-      {% for s in site.data.secciones %}<a href="{{ '/secciones/' | append: s.slug | append: '/' | relative_url }}">{{ s.nombre }}</a>{% endfor %}
-      <a href="{{ '/quienes-somos/' | relative_url }}">Quiénes somos</a>
+      {% for s in site.data.secciones %}<a href="{{ '/secciones/' | append: s.slug | append: '/' | relative_url }}"{% if page.seccion == s.slug %} class="activo" aria-current="page"{% endif %}>{{ s.nombre }}</a>{% endfor %}
+      <a href="{{ '/quienes-somos/' | relative_url }}"{% if page.url == '/quienes-somos/' %} class="activo" aria-current="page"{% endif %}>Quiénes somos</a>
     </nav>
   </div>
 </header>

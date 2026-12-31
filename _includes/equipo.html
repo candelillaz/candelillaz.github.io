@@ -1,0 +1,8 @@
+<div class="equipo">
+{%- for par in site.data.autores -%}{%- assign p = par[1] -%}{%- if p.grupo == include.grupo %}
+<div class="persona">
+{%- if p.foto != "" %}<img class="persona__foto" src="{{ p.foto | relative_url }}" alt="{{ p.nombre }}">{% else %}{% assign partes = p.nombre | split: " " %}<span class="persona__foto persona__iniciales" aria-hidden="true">{{ partes.first | slice: 0 }}{{ partes.last | slice: 0 }}</span>{% endif -%}
+<div><p class="persona__nombre">{{ p.nombre }}</p><p class="persona__rol">{% if p.rol %}{{ p.rol }}{% else %}{{ p.profesion }}{% endif %}</p>{% if p.instagram != "" %}<p class="persona__red">Instagram <a href="https://www.instagram.com/{{ p.instagram }}/">@{{ p.instagram }}</a></p>{% endif %}</div>
+</div>
+{%- endif -%}{%- endfor %}
+</div>

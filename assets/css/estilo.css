@@ -243,3 +243,29 @@ sup[role="doc-noteref"] a, .footnote { text-decoration: none !important; font-we
 
 .cifras { grid-template-columns: repeat(2, 1fr); }
 @media (max-width: 520px) { .cifras { grid-template-columns: 1fr; } }
+
+/* Menú de secciones como botones */
+.menu { gap: 8px; }
+.menu a { display: inline-block; padding: 7px 14px; border-radius: 999px; background: #F1EDE9; color: var(--texto); font-size: 14px; line-height: 1.2; white-space: nowrap; transition: background .15s, color .15s; }
+.menu a:hover { background: #E1DEDA; color: var(--texto); }
+.menu a.activo { background: #AF4D11; color: #FAF6F1; }
+@media (prefers-color-scheme: dark) { .menu a { background: #24211E; } .menu a:hover { background: #33302C; } }
+@media (max-width: 720px) {
+  .menu { flex-wrap: nowrap; overflow-x: auto; width: 100%; padding-bottom: 4px; scrollbar-width: none; -webkit-overflow-scrolling: touch; }
+  .menu::-webkit-scrollbar { display: none; }
+}
+
+/* Franja y pie */
+.franja__botones { display: flex; flex-wrap: wrap; gap: 12px; }
+.pie__isotipo { height: 56px; width: auto; margin-bottom: 14px; }
+
+/* Equipo y colaboradores */
+.equipo { display: grid; grid-template-columns: repeat(auto-fill, minmax(240px, 1fr)); gap: 20px 28px; margin: 8px 0 32px; }
+.persona { display: flex; align-items: center; gap: 14px; }
+.persona p { margin: 0 !important; line-height: 1.4; }
+.equipo .persona__foto { flex: 0 0 72px; margin: 0; width: 72px; height: 72px; border-radius: 50%; object-fit: cover; }
+.persona__iniciales { display: flex; align-items: center; justify-content: center; background: #D18D37; color: #2B1A10; font-family: var(--subtitulos); font-weight: 700; font-size: 24px; }
+.persona__nombre { font-family: var(--titulos); font-weight: 700; font-size: 17px; }
+.persona__rol { font-size: 14px; color: var(--suave); }
+.persona__red { font-size: 14px; color: var(--tenue); }
+.persona__red a { color: var(--acento); }

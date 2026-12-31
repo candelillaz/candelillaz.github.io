@@ -1,5 +1,5 @@
 title: Candelillaz
-description: Medio de comunicación independiente que aborda temas sociales, políticos, culturales y ambientales desde una perspectiva crítica.
+description: Medio independiente de Panamá que cuenta historias sobre temas sociales, políticos, culturales y ambientales.
 lema: Periodismo territorial y crítico
 url: "https://candelillaz.github.io"
 baseurl: ""
@@ -7,6 +7,7 @@ lang: es
 timezone: America/Panama
 instagram: candelillaz
 correo: candelillamedio@gmail.com
+youtube: Candelillaz
 
 permalink: /:year/:month/:title/
 
