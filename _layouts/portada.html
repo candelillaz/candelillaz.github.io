@@ -1,0 +1,60 @@
+---
+layout: base
+---
+{% assign destacada = site.posts | where: "destacada", true | first %}
+{% unless destacada %}{% assign destacada = site.posts | first %}{% endunless %}
+
+{% if destacada %}
+{% assign sec = site.data.secciones | where: "slug", destacada.seccion | first %}
+{% assign au = site.data.autores[destacada.autor] %}
+<section class="destacada">
+  <div class="contenedor destacada__fila">
+    <div class="destacada__texto">
+      {% if sec %}<p class="etiqueta etiqueta--amarilla">{{ sec.nombre }}</p>{% endif %}
+      <h1 class="destacada__titulo"><a href="{{ destacada.url | relative_url }}">{{ destacada.title }}</a></h1>
+      {% if destacada.bajada %}<p class="destacada__bajada">{{ destacada.bajada }}</p>{% endif %}
+      <p class="meta meta--clara">{% if au %}Por {{ au.nombre }} · {% endif %}{{ destacada.date | date: "%d/%m/%Y" }}</p>
+    </div>
+    {% if destacada.imagen %}
+    <a class="destacada__imagen" href="{{ destacada.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ destacada.imagen | relative_url }}" alt=""></a>
+    {% endif %}
+  </div>
+</section>
+{% endif %}
+
+{% assign cifras = site.posts | where: "seccion", "cifras-en-contexto" %}
+{% if cifras.size > 0 %}
+<section class="contenedor bloque">
+  <div class="bloque__cabecera bloque__cabecera--acento">
+    <h2>Cifras en contexto</h2>
+    <a href="{{ '/secciones/cifras-en-contexto/' | relative_url }}" class="ver-todo">Ver todo</a>
+  </div>
+  <div class="rejilla">
+    {% for nota in cifras limit: 3 %}{% include tarjeta.html nota=nota %}{% endfor %}
+  </div>
+</section>
+{% endif %}
+
+{% assign investigacion = site.posts | where: "seccion", "investigacion" %}
+{% assign ciencia = site.posts | where: "seccion", "ciencia" %}
+{% assign entrevistas = site.posts | where: "seccion", "entrevistas" %}
+{% assign opinion = site.posts | where: "seccion", "opinion" %}
+<section class="contenedor bloque dos-columnas">
+  <div class="dos-columnas__principal">
+    <div class="bloque__cabecera"><h2>Investigación</h2><a href="{{ '/secciones/investigacion/' | relative_url }}" class="ver-todo">Ver todo</a></div>
+    {% for nota in investigacion limit: 2 %}{% include tarjeta.html nota=nota %}{% else %}<p class="vacio">Pronto publicaremos aquí.</p>{% endfor %}
+    <div class="bloque__cabecera"><h2>Entrevistas y ciencia</h2></div>
+    {% assign otras = entrevistas | concat: ciencia | sort: "date" | reverse %}
+    {% for nota in otras limit: 2 %}{% include tarjeta.html nota=nota %}{% else %}<p class="vacio">Pronto publicaremos aquí.</p>{% endfor %}
+  </div>
+  <aside class="dos-columnas__lateral">
+    <div class="bloque__cabecera"><h2>Opinión</h2></div>
+    {% for nota in opinion limit: 4 %}
+      {% assign au = site.data.autores[nota.autor] %}
+      <article class="columna">
+        {% if au %}<p class="columna__autor">{{ au.nombre }}</p>{% endif %}
+        <h3><a href="{{ nota.url | relative_url }}">{{ nota.title }}</a></h3>
+      </article>
+    {% else %}<p class="vacio">Pronto publicaremos aquí.</p>{% endfor %}
+  </aside>
+</section>

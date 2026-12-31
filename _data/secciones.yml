@@ -1,0 +1,11 @@
+# Secciones del menú. El "slug" es lo que se escribe en la línea "seccion:" de cada nota.
+- slug: cifras-en-contexto
+  nombre: Cifras en contexto
+- slug: investigacion
+  nombre: Investigación
+- slug: opinion
+  nombre: Opinión
+- slug: entrevistas
+  nombre: Entrevistas
+- slug: ciencia
+  nombre: Ciencia

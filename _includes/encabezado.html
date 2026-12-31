@@ -1,0 +1,15 @@
+<header class="encabezado">
+  <div class="contenedor encabezado__fila">
+    <a class="marca" href="{{ '/' | relative_url }}" aria-label="Candelillaz, ir a la portada">
+      <img class="marca__isotipo" src="{{ '/imagenes/isotipo-naranja.png' | relative_url }}" alt="">
+      <picture>
+        <source srcset="{{ '/imagenes/logotipo-blanco.png' | relative_url }}" media="(prefers-color-scheme: dark)">
+        <img class="marca__logotipo" src="{{ '/imagenes/logotipo-negro.png' | relative_url }}" alt="Candelillaz">
+      </picture>
+    </a>
+    <nav class="menu" aria-label="Secciones">
+      {% for s in site.data.secciones %}<a href="{{ '/secciones/' | append: s.slug | append: '/' | relative_url }}">{{ s.nombre }}</a>{% endfor %}
+      <a href="{{ '/quienes-somos/' | relative_url }}">Quiénes somos</a>
+    </nav>
+  </div>
+</header>

@@ -1,0 +1,6 @@
+<figure class="grafico-figura">
+<p class="grafico-figura__titulo">{{ include.titulo }}</p>
+{% include graficos/{{ include.id }}.html %}
+{% if include.nota %}<p class="grafico-figura__nota">{{ include.nota }}</p>{% endif %}
+<figcaption>Fuente: {{ include.fuente }}</figcaption>
+</figure>

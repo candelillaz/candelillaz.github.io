@@ -1,0 +1,4 @@
+<figure class="figura{% if include.vertical %} figura--vertical{% endif %}">
+<img src="{{ include.src | relative_url }}" alt="{{ include.alt | escape }}" loading="lazy">
+{% if include.pie %}<figcaption>{{ include.pie }}</figcaption>{% endif %}
+</figure>

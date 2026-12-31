@@ -1,0 +1,21 @@
+# Fichas de autoría. En cada nota se escribe "autor:" con la clave (por ejemplo, itzel).
+# Para sumar a un colega, copia el bloque completo y cambia los datos.
+# El contacto es solo el usuario de Instagram, sin la arroba.
+itzel:
+  nombre: Itzel A. Lasso
+  profesion: Periodista
+  foto: ""
+  instagram: theseedt
+  bio: ""
+adolfo:
+  nombre: Adolfo Berrios
+  profesion: Periodista
+  foto: ""
+  instagram: adolfo.berrios
+  bio: ""
+lili:
+  nombre: Lili Mendoza
+  profesion: Escritora y columnista
+  foto: /imagenes/autores/lili-mendoza.jpg
+  instagram: liliamendozapty
+  bio: "Escritora y columnista panameña (1974). Presenció la invasión desde el edificio Poly, en Calidonia. Detesta los fuegos artificiales."

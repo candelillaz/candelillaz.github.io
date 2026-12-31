@@ -1,0 +1,11 @@
+---
+layout: base
+---
+{% assign notas = site.posts | where: "seccion", page.seccion %}
+<section class="contenedor bloque">
+  <div class="bloque__cabecera bloque__cabecera--acento"><h1>{{ page.title }}</h1></div>
+  {% if page.descripcion %}<p class="seccion__descripcion">{{ page.descripcion }}</p>{% endif %}
+  <div class="rejilla">
+    {% for nota in notas %}{% include tarjeta.html nota=nota %}{% else %}<p class="vacio">Pronto publicaremos aquí.</p>{% endfor %}
+  </div>
+</section>

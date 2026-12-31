@@ -1,0 +1,13 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{% if page.title %}{{ page.title }} · {{ site.title }}{% else %}{{ site.title }} · {{ site.lema }}{% endif %}</title>
+<meta name="description" content="{{ page.bajada | default: site.description | strip_html | escape }}">
+<meta property="og:title" content="{{ page.title | default: site.title | escape }}">
+<meta property="og:description" content="{{ page.bajada | default: site.description | strip_html | escape }}">
+{% if page.imagen %}<meta property="og:image" content="{{ page.imagen | absolute_url }}">{% endif %}
+<link rel="icon" href="{{ '/imagenes/isotipo-naranja.png' | relative_url }}">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;700&family=Merriweather:ital,wght@0,400;0,700;1,400&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="{{ '/assets/css/estilo.css' | relative_url }}">
+{% feed_meta %}

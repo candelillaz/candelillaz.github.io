@@ -1,0 +1,65 @@
+---
+layout: base
+---
+{% assign sec = site.data.secciones | where: "slug", page.seccion | first %}
+{% assign au = site.data.autores[page.autor] %}
+{% assign palabras = content | strip_html | number_of_words %}
+{% assign minutos = palabras | divided_by: 200 | plus: 1 %}
+<article>
+  <header class="nota__cabecera contenedor-estrecho">
+    {% if sec %}<p class="etiqueta"><a href="{{ '/secciones/' | append: sec.slug | append: '/' | relative_url }}">{{ sec.nombre }}</a></p>{% endif %}
+    {% if page.antetitulo %}<p class="nota__antetitulo">{{ page.antetitulo }}</p>{% endif %}
+    <h1 class="nota__titulo">{{ page.title }}</h1>
+    {% if page.bajada %}<p class="nota__bajada">{{ page.bajada }}</p>{% endif %}
+    <p class="nota__meta">{% if au %}<strong>Por {{ au.nombre }}</strong>{% endif %}<span>{% assign m = page.date | date: "%-m" | minus: 1 %}{{ page.date | date: "%-d" }} de {{ site.data.meses[m] }} de {{ page.date | date: "%Y" }}</span><span>Lectura de {{ minutos }} min</span></p>
+  </header>
+
+  {% if page.imagen and page.imagen_en_nota != false %}
+  <figure class="nota__figura{% if page.imagen_vertical %} nota__figura--vertical{% endif %}{% if page.imagen_estrecha %} nota__figura--estrecha{% endif %}">
+    <img src="{{ page.imagen | relative_url }}" alt="{{ page.imagen_texto | default: '' | escape }}">
+    {% if page.imagen_pie %}<figcaption>{{ page.imagen_pie }}</figcaption>{% endif %}
+  </figure>
+  {% endif %}
+
+  <div class="nota__cuerpo contenedor-estrecho">
+    {{ content }}
+  </div>
+
+  <div class="contenedor-estrecho nota__cierre">
+    {% if page.metodologia %}
+    <aside class="metodo">
+      <p class="metodo__titulo">Cómo hicimos esta nota</p>
+      <p>{{ page.metodologia }}</p>
+    </aside>
+    {% endif %}
+    {% if au %}
+    <aside class="autoria">
+      {% if au.foto != "" %}<img class="autoria__foto" src="{{ au.foto | relative_url }}" alt="">{% endif %}
+      <div>
+        <p class="autoria__nombre">{{ au.nombre }}</p>
+        <p class="autoria__profesion">{{ au.profesion }}</p>
+        {% if au.bio != "" %}<p class="autoria__bio">{{ au.bio }}</p>{% endif %}
+        {% if au.instagram != "" %}<p class="autoria__contacto">Instagram <a href="https://www.instagram.com/{{ au.instagram }}/">@{{ au.instagram }}</a></p>{% endif %}
+      </div>
+    </aside>
+    {% endif %}
+  </div>
+</article>
+
+{% if sec %}
+{% assign relacionadas = site.posts | where: "seccion", page.seccion %}
+<section class="relacionadas">
+  <div class="contenedor">
+    <h2>Más de {{ sec.nombre }}</h2>
+    <div class="rejilla">
+      {% assign mostradas = 0 %}
+      {% for nota in relacionadas %}
+        {% if nota.url != page.url and mostradas < 3 %}
+          <a class="relacionadas__enlace" href="{{ nota.url | relative_url }}">{{ nota.title }}</a>
+          {% assign mostradas = mostradas | plus: 1 %}
+        {% endif %}
+      {% endfor %}
+    </div>
+  </div>
+</section>
+{% endif %}

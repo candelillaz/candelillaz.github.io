@@ -1,0 +1,11 @@
+{% assign sec = site.data.secciones | where: "slug", include.nota.seccion | first %}
+<article class="tarjeta">
+  <a href="{{ include.nota.url | relative_url }}" class="tarjeta__imagen" tabindex="-1" aria-hidden="true">
+    {% if include.nota.imagen %}<img src="{{ include.nota.imagen | relative_url }}" alt="" loading="lazy">{% endif %}
+  </a>
+  {% if sec %}<p class="etiqueta">{{ sec.nombre }}</p>{% endif %}
+  <h3 class="tarjeta__titulo"><a href="{{ include.nota.url | relative_url }}">{{ include.nota.title }}</a></h3>
+  {% if include.nota.bajada %}<p class="tarjeta__bajada">{{ include.nota.bajada }}</p>{% endif %}
+  {% assign au = site.data.autores[include.nota.autor] %}
+  <p class="meta">{% if au %}Por {{ au.nombre }} · {% endif %}{{ include.nota.date | date: "%d/%m/%Y" }}</p>
+</article>

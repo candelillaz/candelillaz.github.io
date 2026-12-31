@@ -1,0 +1,22 @@
+<section class="franja">
+  <div class="contenedor franja__fila">
+    <p class="franja__lema">{{ site.lema }}</p>
+    <a class="boton" href="https://www.instagram.com/{{ site.instagram }}/">Síguenos en Instagram</a>
+  </div>
+</section>
+<footer class="pie">
+  <div class="contenedor pie__fila">
+    <div class="pie__marca">
+      <img src="{{ '/imagenes/logotipo-blanco.png' | relative_url }}" alt="Candelillaz" class="pie__logotipo">
+      <p>{{ site.description }}</p>
+    </div>
+    <nav class="pie__enlaces" aria-label="Enlaces del pie">
+      <a href="{{ '/quienes-somos/' | relative_url }}">Quiénes somos</a>
+      <a href="{{ '/contacto/' | relative_url }}">Contacto</a>
+      <a href="{{ '/feed.xml' | relative_url }}">RSS</a>
+    </nav>
+    <nav class="pie__enlaces" aria-label="Redes">
+      <a href="https://www.instagram.com/{{ site.instagram }}/">Instagram · @{{ site.instagram }}</a>
+    </nav>
+  </div>
+</footer>
