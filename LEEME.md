@@ -14,7 +14,7 @@ Guía corta para publicar y mantener la web. Este archivo no aparece en la web.
 | Línea | Para qué sirve |
 |---|---|
 | `title` | Titular de la nota |
-| `seccion` | Sección donde aparece. Usa una de estas claves `cifras-en-contexto`, `investigacion`, `opinion`, `entrevistas`, `ciencia` |
+| `seccion` | Sección donde aparece. Usa una de estas claves `cifras-en-contexto`, `reportaje`, `investigacion`, `opinion`, `entrevistas`, `ciencia` |
 | `autor` | Clave del autor en `_data/autores.yml` |
 | `antetitulo` | Línea opcional encima del titular |
 | `bajada` | Resumen de una o dos oraciones |

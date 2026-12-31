@@ -13,7 +13,7 @@ layout: base
       {% if sec %}<p class="etiqueta etiqueta--amarilla">{{ sec.nombre }}</p>{% endif %}
       <h1 class="destacada__titulo"><a href="{{ destacada.url | relative_url }}">{{ destacada.title }}</a></h1>
       {% if destacada.bajada %}<p class="destacada__bajada">{{ destacada.bajada }}</p>{% endif %}
-      <p class="meta meta--clara">{% if au %}Por {{ au.nombre }} · {% endif %}{{ destacada.date | date: "%d/%m/%Y" }}</p>
+      <p class="meta meta--clara">{% if au %}Por {{ au.nombre }}. {% endif %}{{ destacada.date | date: "%d/%m/%Y" }}</p>
     </div>
     {% if destacada.imagen %}
     <a class="destacada__imagen" href="{{ destacada.url | relative_url }}" tabindex="-1" aria-hidden="true"><img src="{{ destacada.imagen | relative_url }}" alt=""></a>
@@ -35,17 +35,22 @@ layout: base
 </section>
 {% endif %}
 
+{% assign reportajes = site.posts | where: "seccion", "reportaje" %}
 {% assign investigacion = site.posts | where: "seccion", "investigacion" %}
 {% assign ciencia = site.posts | where: "seccion", "ciencia" %}
 {% assign entrevistas = site.posts | where: "seccion", "entrevistas" %}
 {% assign opinion = site.posts | where: "seccion", "opinion" %}
+{% assign otras = investigacion | concat: entrevistas | concat: ciencia | sort: "date" | reverse %}
 <section class="contenedor bloque dos-columnas">
   <div class="dos-columnas__principal">
-    <div class="bloque__cabecera"><h2>Investigación</h2><a href="{{ '/secciones/investigacion/' | relative_url }}" class="ver-todo">Ver todo</a></div>
-    {% for nota in investigacion limit: 2 %}{% include tarjeta.html nota=nota %}{% else %}<p class="vacio">Pronto publicaremos aquí.</p>{% endfor %}
-    <div class="bloque__cabecera"><h2>Entrevistas y ciencia</h2></div>
-    {% assign otras = entrevistas | concat: ciencia | sort: "date" | reverse %}
-    {% for nota in otras limit: 2 %}{% include tarjeta.html nota=nota %}{% else %}<p class="vacio">Pronto publicaremos aquí.</p>{% endfor %}
+    <div class="bloque__cabecera"><h2>Reportaje</h2><a href="{{ '/secciones/reportaje/' | relative_url }}" class="ver-todo">Ver todo</a></div>
+    {% assign n = 0 %}
+    {% for nota in reportajes %}{% if nota.url != destacada.url and n < 3 %}{% include tarjeta.html nota=nota %}{% assign n = n | plus: 1 %}{% endif %}{% endfor %}
+    {% if n == 0 %}<p class="vacio">Pronto publicaremos aquí.</p>{% endif %}
+    {% if otras.size > 0 %}
+    <div class="bloque__cabecera"><h2>Investigación, entrevistas y ciencia</h2></div>
+    {% for nota in otras limit: 2 %}{% include tarjeta.html nota=nota %}{% endfor %}
+    {% endif %}
   </div>
   <aside class="dos-columnas__lateral">
     <div class="bloque__cabecera"><h2>Opinión</h2></div>

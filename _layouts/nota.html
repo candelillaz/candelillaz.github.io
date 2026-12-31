@@ -11,7 +11,7 @@ layout: base
     {% if page.antetitulo %}<p class="nota__antetitulo">{{ page.antetitulo }}</p>{% endif %}
     <h1 class="nota__titulo">{{ page.title }}</h1>
     {% if page.bajada %}<p class="nota__bajada">{{ page.bajada }}</p>{% endif %}
-    <p class="nota__meta">{% if au %}<strong>Por {{ au.nombre }}</strong>{% endif %}<span>{% assign m = page.date | date: "%-m" | minus: 1 %}{{ page.date | date: "%-d" }} de {{ site.data.meses[m] }} de {{ page.date | date: "%Y" }}</span><span>Lectura de {{ minutos }} min</span></p>
+    {% assign m = page.date | date: "%-m" | minus: 1 %}<p class="nota__meta">{% if au %}<strong>Por {{ au.nombre }}</strong>. {% endif %}{{ page.date | date: "%-d" }} de {{ site.data.meses[m] }} de {{ page.date | date: "%Y" }}. Lectura de {{ minutos }} min</p>
   </header>
 
   {% if page.imagen and page.imagen_en_nota != false %}

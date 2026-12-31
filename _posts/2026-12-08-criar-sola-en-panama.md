@@ -2,12 +2,11 @@
 layout: nota
 title: Criar sola en Panamá
 bajada: Cuatro madres panameñas cuentan qué significa criar sin corresponsabilidad
-seccion: investigacion
+seccion: reportaje
 autor: itzel
 imagen: /imagenes/criar-sola/mujeres-gunas.jpg
 imagen_texto: Mujeres gunas con sus hijos frente a una casa de caña
 imagen_pie: Foto de Aris Mariota / Guasimo
-destacada: true
 metodologia: "Candelillaz entrevistó a cuatro madres que crían solas en Panamá y a una especialista en derechos humanos y género, con una misma guía de preguntas sobre jornada, estudios, red de apoyo, costos de cuidado, pensión alimenticia y empleo. Las madres firmaron un consentimiento informado. Dos de ellas aparecen con seudónimo y las otras dos solo con su nombre de pila."
 ---
 

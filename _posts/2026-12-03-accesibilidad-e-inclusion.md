@@ -3,7 +3,7 @@ layout: nota
 title: Accesibilidad e inclusión, los pendientes de Panamá con las personas con discapacidad
 antetitulo: 3 de diciembre, Día Internacional de las Personas con Discapacidad
 bajada: En Panamá viven 781,478 personas con alguna discapacidad. Las leyes que protegen sus derechos existen, pero en el día a día se topan con barreras de accesibilidad, discriminación laboral y trabas para acceder al crédito
-seccion: investigacion
+seccion: reportaje
 autor: adolfo
 imagen: /imagenes/accesibilidad/baja-vision.jpg
 imagen_vertical: true

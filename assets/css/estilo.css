@@ -86,7 +86,7 @@ h1, h2, h3 { font-family: var(--titulos); font-weight: 700; line-height: 1.25; m
 .nota__cabecera { padding-top: 48px; padding-bottom: 28px; }
 .nota__titulo { font-size: clamp(30px, 5vw, 44px); line-height: 1.12; margin: 12px 0 16px; }
 .nota__bajada { margin: 0 0 22px; font-family: var(--subtitulos); font-weight: 500; font-size: 21px; line-height: 1.5; color: var(--suave); }
-.nota__meta { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 0; padding: 12px 0; border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); font-size: 14px; color: var(--tenue); }
+.nota__meta { margin: 0; padding: 12px 0; border-top: 1px solid var(--linea); border-bottom: 1px solid var(--linea); font-size: 14px; color: var(--tenue); }
 .nota__meta strong { color: var(--texto); }
 .nota__figura { max-width: 980px; margin: 0 auto; padding: 0 24px; }
 .nota__figura img { width: 100%; border-radius: 6px; }

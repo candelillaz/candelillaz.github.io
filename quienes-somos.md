@@ -4,13 +4,11 @@ title: Quiénes somos
 permalink: /quienes-somos/
 ---
 
-Candelillaz es un medio de comunicación independiente que aborda temas sociales, políticos, culturales y ambientales desde una perspectiva crítica. Damos espacio a historias, voces y realidades poco representadas en la agenda mediática, mediante el periodismo de investigación, de datos, el análisis y la narración de los hechos con responsabilidad.
+Candelillaz es un medio independiente de Panamá que cuenta historias sobre temas sociales, políticos, culturales y ambientales. Nos interesan los asuntos que suelen quedar fuera de la agenda de los grandes medios y las personas que viven esas realidades, y los contamos con reportajes, datos, entrevistas y columnas de opinión.
 
-## Concepto editorial
+El nombre viene de la candelilla (*Wasmannia auropunctata*), una hormiga pequeña que trabaja en colonia. Así queremos funcionar, como un equipo pequeño que suma a colaboradores y aliados para hacer un periodismo cuidadoso, claro y verificado.
 
-Candelillaz es un medio pequeño, pero incisivo. Como la hormiga que nos da nombre (*Wasmannia auropunctata*), apostamos por el trabajo articulado. Nos interesa identificar asuntos que suelen pasar inadvertidos y explorar lo que revelan sobre procesos y problemáticas de mayor alcance.
-
-Buscamos trabajar en red, sumar distintas capacidades y desarrollar contenidos que puedan abordarse desde el periodismo de investigación y de datos, en nuevos formatos.
+Si te interesa que contemos algo, tienes una historia, un dato o una corrección, escríbenos a [candelillamedio@gmail.com](mailto:candelillamedio@gmail.com) o por mensaje directo a [@candelillaz](https://www.instagram.com/candelillaz/).
 
 ## Equipo
 

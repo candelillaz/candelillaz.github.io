@@ -6,6 +6,7 @@ baseurl: ""
 lang: es
 timezone: America/Panama
 instagram: candelillaz
+correo: candelillamedio@gmail.com
 
 permalink: /:year/:month/:title/
 
