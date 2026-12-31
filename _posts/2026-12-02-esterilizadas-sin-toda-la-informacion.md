@@ -56,6 +56,4 @@ Para la ENASSER se visitaron 12,852 viviendas entre el 15 de octubre de 2023 y e
 
 Las cifras sobre la información recibida corresponden a mujeres de 15 a 49 años que empezaron a usar su método actual en los cinco años previos a la encuesta. En el caso de la esterilización se entrevistó a 544 mujeres, que con los factores de expansión de la encuesta representan a unas 97 mil en todo el país.
 
-En Candelillaz queremos escuchar a las mujeres detrás de estas cifras. Si quieres contarnos tu experiencia, escríbenos por mensaje directo a [@candelillaz](https://www.instagram.com/candelillaz/).
-
 Esta nota se publicó primero como carrusel en Instagram el 2 de diciembre de 2026. Sigue nuestro contenido en [@candelillaz](https://www.instagram.com/candelillaz/).
