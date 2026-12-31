@@ -1,6 +1,6 @@
 ---
 layout: nota
-title: Cubrir con un velo: el calvario y la cruz
+title: Cubrir con un velo, el calvario y la cruz
 antetitulo: Invasión de Panamá por los Estados Unidos
 seccion: opinion
 autor: Lili Mendoza
