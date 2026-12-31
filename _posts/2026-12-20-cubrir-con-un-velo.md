@@ -2,7 +2,7 @@
 layout: nota
 title: Cubrir con un velo, el calvario y la cruz
 antetitulo: Invasión de Panamá por los Estados Unidos
-seccion: opinion
+seccion: opinión
 autor: Lili Mendoza
 imagen: /imagenes/cubrir-con-un-velo/incendio-1989.jpg
 imagen_estrecha: true
