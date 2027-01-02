@@ -1,6 +1,6 @@
 ---
 layout: nota
-title: Panamá ya tiene una guía digital de sus 239 anfibios
+title: Una nueva app para identificar los anfibios de Panamá
 bajada: Anfibia, creada por los herpetólogos Abel Batista y Marcos Ponce, reúne fichas, fotos y cantos de las ranas, sapos, salamandras y cecilias del país, un grupo que está entre los más amenazados del planeta y entre los que menos atención reciben.
 seccion: ciencia
 destacada: true
