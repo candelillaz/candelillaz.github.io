@@ -1,6 +1,6 @@
 ---
 layout: nota
-title: Una nueva app para identificar los anfibios en Panamá
+title: Una nueva app para identificar anfibios en Panamá
 bajada: Anfibia, creada por los herpetólogos Abel Batista y Marcos Ponce, reúne fichas, fotos y cantos de las ranas, sapos, salamandras y cecilias del país, un grupo que está entre los más amenazados del planeta y entre los que menos atención reciben.
 seccion: ciencia
 destacada: true
