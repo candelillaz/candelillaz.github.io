@@ -3,7 +3,7 @@ layout: nota
 title: Sin dinero para encontrar la verdad
 bajada: La Comisión 20 de Diciembre de 1989, que desde 2016 ha confirmado 239 víctimas de la invasión de Estados Unidos a Panamá y devuelto a sus familias los restos de 14 personas, dejará de existir el 22 de enero de 2027 si no recibe fondos ni una nueva prórroga
 seccion: reportaje
-destacada: true
+destacada: false
 autor: adolfo
 imagen: /imagenes/sin-dinero/entrega-de-restos.jpg
 imagen_texto: Entrega de restos a una familia en el cementerio
